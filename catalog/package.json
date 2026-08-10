@@ -13,6 +13,9 @@
     "html": "scripts/generate-plugins-table-html.js",
     "show": "open generated/index.html"
   },
+  "engines": {
+    "node": ">=24 <25"
+  },
   "dependencies": {
     "node-fetch": "^3.3.2"
   }
